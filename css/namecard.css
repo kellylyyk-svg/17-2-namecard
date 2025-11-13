@@ -38,3 +38,6 @@ body > div > * {border: 1px solid blue;} */
 .direction .title {text-align: center; font-size: 16px; margin-bottom: 50px;}
 .direction .direct_map {height: 400px;}
 
+.qrimg {width: 50px; position: absolute; left: 30px; top: 70px;}
+.qrimg img {width: 100%;}
+
